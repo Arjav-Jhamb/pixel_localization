@@ -1,4 +1,4 @@
-markdown# Pixel Localization using Deep Learning
+# Pixel Localization using Deep Learning
 
 A deep learning project that uses Convolutional Neural Networks (CNNs) to predict the coordinates of a single white pixel in 50x50 grayscale images.
 
